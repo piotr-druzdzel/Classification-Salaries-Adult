@@ -81,15 +81,18 @@ Leaving sex and race out of the model does not remove them. Its average precisio
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
     A["UCI archive<br/>SHA-256 checked"] --> B["Training set<br/>32,561 people"]
     A --> C["Test set<br/>16,281 people"]
     B --> D["5-fold cross-validation<br/>baseline + 4 model families"]
     B --> E["Out-of-fold predictions<br/>threshold for the best F1"]
-    D --> F["Gradient boosting,<br/>refitted on all training data"]
+    D --> F["Gradient boosting,<br/>refitted on all<br/>training data"]
     E --> F
-    F --> G["Test set, used once:<br/>scores, calibration,<br/>importance, errors by group"]
+    F --> G["Test set, used once:<br/>scores, calibration,<br/>importance,<br/>errors by group"]
     C --> G
+    G ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | | |
