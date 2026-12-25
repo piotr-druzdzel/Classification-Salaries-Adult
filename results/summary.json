@@ -1,0 +1,241 @@
+{
+  "data": {
+    "train_rows": 32561,
+    "test_rows": 16281,
+    "test_share_over_50k": 0.236226
+  },
+  "cross_validation": {
+    "Baseline: always ≤50K": {
+      "roc_auc": {
+        "mean": 0.5,
+        "std": 0.0
+      },
+      "average_precision": {
+        "mean": 0.24081,
+        "std": 4.7e-05
+      },
+      "accuracy": {
+        "mean": 0.75919,
+        "std": 4.7e-05
+      }
+    },
+    "Logistic regression": {
+      "roc_auc": {
+        "mean": 0.899787,
+        "std": 0.00202
+      },
+      "average_precision": {
+        "mean": 0.740278,
+        "std": 0.011768
+      },
+      "accuracy": {
+        "mean": 0.844968,
+        "std": 0.002541
+      }
+    },
+    "k-nearest neighbours": {
+      "roc_auc": {
+        "mean": 0.898669,
+        "std": 0.002807
+      },
+      "average_precision": {
+        "mean": 0.732104,
+        "std": 0.008321
+      },
+      "accuracy": {
+        "mean": 0.845367,
+        "std": 0.003774
+      }
+    },
+    "Random forest": {
+      "roc_auc": {
+        "mean": 0.894353,
+        "std": 0.004232
+      },
+      "average_precision": {
+        "mean": 0.747842,
+        "std": 0.007333
+      },
+      "accuracy": {
+        "mean": 0.849452,
+        "std": 0.004097
+      }
+    },
+    "Gradient boosting": {
+      "roc_auc": {
+        "mean": 0.928581,
+        "std": 0.001388
+      },
+      "average_precision": {
+        "mean": 0.829674,
+        "std": 0.004291
+      },
+      "accuracy": {
+        "mean": 0.87356,
+        "std": 0.004121
+      }
+    }
+  },
+  "smallest_fold_lead": {
+    "roc_auc": 0.026534,
+    "average_precision": 0.07275
+  },
+  "test": {
+    "Baseline: always ≤50K": {
+      "roc_auc": 0.5,
+      "average_precision": 0.236226,
+      "accuracy": 0.763774
+    },
+    "Logistic regression": {
+      "roc_auc": 0.898833,
+      "average_precision": 0.736157,
+      "accuracy": 0.847245
+    },
+    "k-nearest neighbours": {
+      "roc_auc": 0.895771,
+      "average_precision": 0.725784,
+      "accuracy": 0.846815
+    },
+    "Random forest": {
+      "roc_auc": 0.890806,
+      "average_precision": 0.739814,
+      "accuracy": 0.845833
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.92679,
+      "average_precision": 0.824624,
+      "accuracy": 0.871814
+    }
+  },
+  "threshold": {
+    "chosen": 0.382754,
+    "at_0.5": {
+      "precision": 0.768222,
+      "recall": 0.654966,
+      "accuracy": 0.871814
+    },
+    "at_chosen": {
+      "precision": 0.693603,
+      "recall": 0.74987,
+      "accuracy": 0.862662
+    }
+  },
+  "balanced_weights": {
+    "cv_average_precision": 0.828455,
+    "cv_log_loss": 0.330917,
+    "plain_cv_log_loss": 0.277363,
+    "test_ece": 0.103392,
+    "plain_test_ece": 0.007125
+  },
+  "importance": {
+    "capital_gain": 0.246689,
+    "marital_status": 0.073496,
+    "age": 0.063342,
+    "education_num": 0.053312,
+    "capital_loss": 0.044971,
+    "occupation": 0.034386,
+    "relationship": 0.025449,
+    "hours_per_week": 0.018391,
+    "workclass": 0.005964,
+    "sex": 0.001885,
+    "native_country": 0.001248,
+    "race": 0.00058
+  },
+  "importance_household_together": 0.166323,
+  "capital_gain": {
+    "test_share_with_any": 0.08126,
+    "share_over_50k_with_any": 0.615268,
+    "share_over_50k_without": 0.202701
+  },
+  "by_sex": {
+    "Male": {
+      "n": 10860,
+      "flagged": 3589,
+      "base_rate": 0.299816,
+      "selection_rate": 0.330479,
+      "tpr": 0.762592,
+      "fpr": 0.14545,
+      "precision": 0.691836
+    },
+    "Female": {
+      "n": 5421,
+      "flagged": 569,
+      "base_rate": 0.108836,
+      "selection_rate": 0.104962,
+      "tpr": 0.679661,
+      "fpr": 0.034775,
+      "precision": 0.704745
+    }
+  },
+  "by_race": {
+    "White": {
+      "n": 13946,
+      "flagged": 3827,
+      "base_rate": 0.250251,
+      "selection_rate": 0.274416,
+      "tpr": 0.759312,
+      "fpr": 0.112567,
+      "precision": 0.692448
+    },
+    "Black": {
+      "n": 1561,
+      "flagged": 159,
+      "base_rate": 0.11467,
+      "selection_rate": 0.101858,
+      "tpr": 0.620112,
+      "fpr": 0.034732,
+      "precision": 0.698113
+    },
+    "Asian-Pac-Islander": {
+      "n": 480,
+      "flagged": 138,
+      "base_rate": 0.277083,
+      "selection_rate": 0.2875,
+      "tpr": 0.714286,
+      "fpr": 0.123919,
+      "precision": 0.688406
+    },
+    "Amer-Indian-Eskimo": {
+      "n": 159,
+      "flagged": 17,
+      "base_rate": 0.119497,
+      "selection_rate": 0.106918,
+      "tpr": 0.631579,
+      "fpr": 0.035714,
+      "precision": 0.705882
+    },
+    "Other": {
+      "n": 135,
+      "flagged": 17,
+      "base_rate": 0.185185,
+      "selection_rate": 0.125926,
+      "tpr": 0.64,
+      "fpr": 0.009091,
+      "precision": 0.941176
+    }
+  },
+  "without_sex_and_race": {
+    "test_average_precision": 0.823926,
+    "by_sex": {
+      "Male": {
+        "n": 10860,
+        "flagged": 3688,
+        "base_rate": 0.299816,
+        "selection_rate": 0.339595,
+        "tpr": 0.77457,
+        "fpr": 0.15334,
+        "precision": 0.683839
+      },
+      "Female": {
+        "n": 5421,
+        "flagged": 622,
+        "base_rate": 0.108836,
+        "selection_rate": 0.114739,
+        "tpr": 0.710169,
+        "fpr": 0.04202,
+        "precision": 0.673633
+      }
+    },
+    "sex_predicted_roc_auc": 0.934683
+  }
+}
